@@ -2,6 +2,8 @@
 
 namespace Toneflix\ResourceModifier\Services\Json;
 
+use Illuminate\Contracts\Support\Arrayable;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\ResourceCollection as JsonResourceCollection;
 
@@ -10,8 +12,8 @@ class ResourceCollection extends JsonResourceCollection
     /**
      * Create a paginate-aware HTTP response.
      *
-     * @param  \Illuminate\Http\Request  $request
-     * @return \Illuminate\Http\JsonResponse
+     * @param  Request  $request
+     * @return JsonResponse
      */
     protected function preparePaginatedResponse($request)
     {
@@ -27,7 +29,7 @@ class ResourceCollection extends JsonResourceCollection
     /**
      * Transform the resource into a JSON array.
      *
-     * @return array|\Illuminate\Contracts\Support\Arrayable|\JsonSerializable
+     * @return array|Arrayable|\JsonSerializable
      */
     public function toArray(Request $request)
     {

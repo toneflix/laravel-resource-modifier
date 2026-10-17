@@ -4,6 +4,7 @@ namespace Toneflix\ResourceModifier\Services\Json;
 
 use Illuminate\Container\Container;
 use Illuminate\Contracts\Support\Arrayable;
+use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource as IlluminateJsonResource;
 use JsonSerializable;
 
@@ -12,7 +13,7 @@ class JsonResource extends IlluminateJsonResource
     /**
      * Resolve the resource to an array.
      *
-     * @param  \Illuminate\Http\Request|null  $request
+     * @param  Request|null  $request
      * @return array
      */
     public function resolve($request = null)

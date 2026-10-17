@@ -2,6 +2,7 @@
 
 namespace Toneflix\ResourceModifier\Services\Json;
 
+use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\PaginatedResourceResponse as JsonPaginatedResourceResponse;
 
 class PaginatedResourceResponse extends JsonPaginatedResourceResponse
@@ -9,7 +10,7 @@ class PaginatedResourceResponse extends JsonPaginatedResourceResponse
     /**
      * Add the pagination information to the response.
      *
-     * @param  \Illuminate\Http\Request  $request
+     * @param  Request  $request
      * @return array
      */
     protected function paginationInformation($request)
@@ -41,7 +42,7 @@ class PaginatedResourceResponse extends JsonPaginatedResourceResponse
 
             $meta = collect(config('resource-modifier.paginated_response_meta'))
                 ->mapWithKeys(function ($value, $key) use ($data, $camelize) {
-                    return [str($value)->when($camelize, fn($v) => $v->camel())->toString() => $data[$key] ?? null];
+                    return [str($value)->when($camelize, fn ($v) => $v->camel())->toString() => $data[$key] ?? null];
                 });
 
             if (isset($response_extra['meta'])) {
