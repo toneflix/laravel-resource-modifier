@@ -2,6 +2,29 @@
 
 All notable changes to `laravel-resource-modifier` will be documented in this file
 
+## 2.0.0 - 2026-10-17
+
+### What's Changed
+
+feat: add Laravel 13 support and move to the toneflix vendor
+
+- Renamed the package from `toneflix-code/laravel-resource-modifier` to `toneflix/laravel-resource-modifier`
+- Renamed the namespace from `ToneflixCode\ResourceModifier` to `Toneflix\ResourceModifier`
+- Require PHP `^8.3|^8.4` and Illuminate `^12.0|^13.0`
+- Upgraded dev tooling to Testbench `^10.11|^11.1` and Pest `^4`
+- Updated the README and CI matrix for Laravel 12 and 13
+
+#### Upgrading
+
+```bash
+composer remove toneflix-code/laravel-resource-modifier
+composer require toneflix/laravel-resource-modifier:^2.0
+
+```
+Then replace `ToneflixCode\ResourceModifier` with `Toneflix\ResourceModifier` in your imports and published config. This release requires Laravel 12 or 13 and PHP 8.3 or later.
+
+**Full Changelog**: https://github.com/toneflix/laravel-resource-modifier/compare/1.1.5...2.0.0
+
 ## v1.1.5 - 2025-03-18
 
 ### What's Changed
