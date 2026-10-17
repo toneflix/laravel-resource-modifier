@@ -1,9 +1,9 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier;
+namespace Toneflix\ResourceModifier;
 
 use Illuminate\Support\ServiceProvider;
-use ToneflixCode\ResourceModifier\Commands\ResourceMakeCommand;
+use Toneflix\ResourceModifier\Commands\ResourceMakeCommand;
 
 /**
  * @method \Illuminate\Support\Stringable replace(string|iterable $search, string|iterable $replace, $caseSensitive = true)

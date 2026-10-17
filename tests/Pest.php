@@ -11,7 +11,7 @@
 |
 */
 
-use ToneflixCode\ResourceModifier\Tests\TestCase;
+use Toneflix\ResourceModifier\Tests\TestCase;
 
 uses(TestCase::class)->in(__DIR__);
 

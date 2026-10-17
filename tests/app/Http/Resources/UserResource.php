@@ -1,9 +1,9 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Tests\App\Http\Resources;
+namespace Toneflix\ResourceModifier\Tests\App\Http\Resources;
 
 use Illuminate\Http\Request;
-use ToneflixCode\ResourceModifier\Services\Json\JsonResource;
+use Toneflix\ResourceModifier\Services\Json\JsonResource;
 
 class UserResource extends JsonResource
 {

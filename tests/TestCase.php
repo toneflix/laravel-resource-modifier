@@ -1,13 +1,13 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Tests;
+namespace Toneflix\ResourceModifier\Tests;
 
 use Illuminate\Contracts\Config\Repository;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Orchestra\Testbench\TestCase as Orchestra;
-use ToneflixCode\ResourceModifier\ResourceModifierServiceProvider;
-use ToneflixCode\ResourceModifier\Tests\Database\Factories\UserFactory;
+use Toneflix\ResourceModifier\ResourceModifierServiceProvider;
+use Toneflix\ResourceModifier\Tests\Database\Factories\UserFactory;
 
 abstract class TestCase extends Orchestra
 {
@@ -22,7 +22,7 @@ abstract class TestCase extends Orchestra
         parent::setUp();
 
         Factory::guessFactoryNamesUsing(
-            fn (string $modelName) => 'ToneflixCode\\ResourceModifier\\Tests\\Database\\Factories\\'.
+            fn (string $modelName) => 'Toneflix\\ResourceModifier\\Tests\\Database\\Factories\\'.
                 class_basename(
                     $modelName
                 ).'Factory'

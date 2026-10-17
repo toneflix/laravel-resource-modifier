@@ -3,7 +3,7 @@
 namespace {{ namespace }};
 
 use Illuminate\Http\Request;
-use ToneflixCode\ResourceModifier\Services\Json\ResourceCollection;
+use Toneflix\ResourceModifier\Services\Json\ResourceCollection;
 
 class {{ class }} extends ResourceCollection
 {

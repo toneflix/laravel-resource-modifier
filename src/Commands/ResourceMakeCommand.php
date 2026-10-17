@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Commands;
+namespace Toneflix\ResourceModifier\Commands;
 
 use Illuminate\Console\GeneratorCommand;
 use Symfony\Component\Console\Attribute\AsCommand;

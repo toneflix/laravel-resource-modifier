@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Tests\Models;
+namespace Toneflix\ResourceModifier\Tests\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;

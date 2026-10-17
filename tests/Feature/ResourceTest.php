@@ -1,8 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use ToneflixCode\ResourceModifier\Tests\App\Http\Resources\UserResource;
-use ToneflixCode\ResourceModifier\Tests\Models\User;
+use Toneflix\ResourceModifier\Tests\App\Http\Resources\UserResource;
+use Toneflix\ResourceModifier\Tests\Models\User;
 
 test('can convert resource to camel case', function () {
     $user = User::factory()->create();

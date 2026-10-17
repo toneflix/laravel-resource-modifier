@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Services\Json;
+namespace Toneflix\ResourceModifier\Services\Json;
 
 use Illuminate\Http\Resources\Json\PaginatedResourceResponse as JsonPaginatedResourceResponse;
 

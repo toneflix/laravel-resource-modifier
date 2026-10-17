@@ -3,9 +3,9 @@
 use App\Http\Resources\XyzCollection;
 use App\Http\Resources\XyzResource;
 use Illuminate\Support\Facades\File;
-use ToneflixCode\ResourceModifier\Services\Json\JsonResource;
-use ToneflixCode\ResourceModifier\Services\Json\ResourceCollection;
-use ToneflixCode\ResourceModifier\Tests\Models\User;
+use Toneflix\ResourceModifier\Services\Json\JsonResource;
+use Toneflix\ResourceModifier\Services\Json\ResourceCollection;
+use Toneflix\ResourceModifier\Tests\Models\User;
 
 test('can create modified resource collection', function () {
 

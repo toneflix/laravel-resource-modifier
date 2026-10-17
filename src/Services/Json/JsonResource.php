@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Services\Json;
+namespace Toneflix\ResourceModifier\Services\Json;
 
 use Illuminate\Container\Container;
 use Illuminate\Contracts\Support\Arrayable;

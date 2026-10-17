@@ -1,10 +1,10 @@
 <?php
 
-namespace ToneflixCode\ResourceModifier\Tests\Database\Factories;
+namespace Toneflix\ResourceModifier\Tests\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
-use ToneflixCode\ResourceModifier\Tests\Models\User;
+use Toneflix\ResourceModifier\Tests\Models\User;
 
 class UserFactory extends Factory
 {

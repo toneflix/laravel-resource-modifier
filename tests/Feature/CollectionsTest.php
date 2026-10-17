@@ -1,8 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use ToneflixCode\ResourceModifier\Tests\App\Http\Resources\UserCollection;
-use ToneflixCode\ResourceModifier\Tests\Models\User;
+use Toneflix\ResourceModifier\Tests\App\Http\Resources\UserCollection;
+use Toneflix\ResourceModifier\Tests\Models\User;
 
 test('can load collection', function () {
 
