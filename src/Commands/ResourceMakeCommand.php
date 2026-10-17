@@ -33,7 +33,7 @@ class ResourceMakeCommand extends GeneratorCommand
     /**
      * Execute the console command.
      *
-     * @return void
+     * @return bool|null
      */
     public function handle()
     {
@@ -41,7 +41,7 @@ class ResourceMakeCommand extends GeneratorCommand
             $this->type = 'Resource collection';
         }
 
-        parent::handle();
+        return parent::handle();
     }
 
     /**
